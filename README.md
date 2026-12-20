@@ -18,6 +18,7 @@ Live site: <https://axlgrey.github.io/kids-corner/>
 - Spot It!: <https://axlgrey.github.io/kids-corner/k-diff/src/>
 - Torch Night!: <https://axlgrey.github.io/kids-corner/k-torch/src/>
 - Train Town!: <https://axlgrey.github.io/kids-corner/k-train/src/>
+- Zoom Town!: <https://axlgrey.github.io/kids-corner/k-drive/src/>
 
 ## Apps
 
@@ -35,6 +36,7 @@ Live site: <https://axlgrey.github.io/kids-corner/>
 | Spot It! | [`k-diff/src/`](k-diff/src/) | A spot-the-difference game with silly sounds and animations. |
 | Torch Night! | [`k-torch/src/`](k-torch/src/) | A 3D torchlight game: shine a torch around a night garden and surprise the animals. |
 | Train Town! | [`k-train/src/`](k-train/src/) | A 3D toy town: drive a cheeky blue engine, toot the whistle and bump into things. |
+| Zoom Town! | [`k-drive/src/`](k-drive/src/) | A 3D toy town: drive a zippy red race car, jump ramps, splash in mud and bump into things. |
 
 ## Balloon Pop!
 
@@ -302,6 +304,34 @@ changing them.
 
 The town and train live in `k-train/src/app.js` and the railway in
 `k-train/src/track.js`; bump `VERSION` in `k-train/src/sw.js` after
+changing them.
+
+## Zoom Town!
+
+- A 3D toy town: drive a zippy red race car with big eyes and a grin around
+  a grid of roads, a stunt park, a park with a fountain, a pond, mud
+  puddles, a car wash, a farm with a windmill, houses and trees.
+- Drive with an on-screen joystick (push where you want to go, pull back to
+  reverse), plus hop, turbo and a horn that plays a tune and makes
+  everyone nearby jump and wave.
+- People, animals, other cars and toys go flying when bumped and land dizzy
+  with something funny to say; houses, trees and lamps bounce the car back
+  and react.
+- Ramps (fast jumps do a barrel roll), boost pads and stars to collect;
+  every 10 stars is a celebration and the best score is saved.
+- Mud makes the car muddy; the car wash, hydrants or the pond clean it.
+- Tap anything for a reaction; tap a road to drop a toy or grass to plant
+  flowers.
+- Chase, top-down and whole-town cameras (drag to orbit, pinch or wheel to
+  zoom), day/night with headlights, and sound with an engine hum. Keys:
+  arrows/WASD drive, `Space` horn, `J`/`Shift` hop, `T`/`X` turbo, `C`
+  camera, `N` night.
+- All models are built from three.js shapes and all sounds are generated
+  in the browser; the only asset is three.js in `k-drive/src/vendor/`.
+- Works fully offline as a PWA.
+
+The town and car live in `k-drive/src/app.js` and the models in
+`k-drive/src/models.js`; bump `VERSION` in `k-drive/src/sw.js` after
 changing them.
 
 ## Adding a New App
